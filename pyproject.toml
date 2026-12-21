@@ -19,6 +19,7 @@ dependencies = [
     "uwsgi-tools>=1.1.1",
     "invenio-records-resources",
     "invenio-vcs>=0.4.0,<1.0.0",
+    "invenio-oauthclient",
 ]
 
 [tool.uv.sources]
@@ -28,6 +29,8 @@ invenio-swh = { git = "https://github.com/inveniosoftware/invenio-swh", rev = "v
 # User profile fixes
 invenio-records-resources = { git = "https://github.com/inveniosoftware/invenio-records-resources", branch = "fix-read-many" }
 invenio-app-rdm = { git = "https://github.com/inveniosoftware/invenio-app-rdm", branch = "feature/orcha" }
+invenio-vcs = { git = "https://github.com/max-moser/invenio-vcs", branch = "mm/oauthclient-rework" }
+invenio-oauthclient = { git = "https://github.com/max-moser/invenio-oauthclient", branch = "mm/authlib" }
 
 [tool.uv.workspace]
 members = [
